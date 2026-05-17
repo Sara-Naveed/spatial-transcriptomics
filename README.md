@@ -124,7 +124,6 @@ Each dataset yielded multiple Leiden clusters visible both in UMAP space and ove
 
 ## 👤 Author
 
-**[Your Name]**  
+SARA NAVEED 
 Spatial Transcriptomics Assignment  
-[Your Institution / Course Name]  
-[Date]
+

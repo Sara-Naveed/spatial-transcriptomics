@@ -1,0 +1,21 @@
+# Large data files - generate these by running the notebook
+*.h5ad
+*.h5
+*.loom
+
+# Zip files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Colab/Jupyter temp
+.config/
+sample_data/
